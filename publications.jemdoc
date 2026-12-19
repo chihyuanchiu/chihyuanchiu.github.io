@@ -52,13 +52,17 @@ Please find below a selected list of my preprints, refereed conference publicati
 
 === Selected Conference Publications:
 
+- [https://arxiv.org/pdf/2610.09350 Learning Unknown Constraints without Unsafe Data via Optimality and Counterfactual Regularization] \n
+-- Zhouyu Zhang, *Chih-Yuan Chiu*, Glen Chou. \n
+-- International Conference on Learning Representations (ICLR), 2027.
+
 - [https://ieeexplore.ieee.org/document/11615953 Control via Incentives and Information in Socio-technical Systems: A Tutorial] \n
 -- Tamer Basar\*, Subhonmesh Bose\*, Philip Brown\*, *Chih-Yuan Chiu*\*, Bryce L. Ferguson\*, Chinmay Maheshwari\*, Ketan Savla\*, Raj Kiriti Velicheti\*, and Manxi Wu\*. \n
 -- American Control Conference (ACC), 2026.
 
-- [https://arxiv.org/pdf/2604.16447 Distributionally Robust Tolls for Traffic Networks with Affine Latency Functions] \n
--- *Chih-Yuan Chiu*, Sarah HQ Li\*, Bryce L Ferguson\*. \n
--- 65th IEEE Conference on Decision and Control (CDC), 2026.
+# - [https://arxiv.org/pdf/2604.16447 Distributionally Robust Tolls for Traffic Networks with Affine Latency Functions] \n
+# -- *Chih-Yuan Chiu*, Sarah HQ Li\*, Bryce L Ferguson\*. \n
+# -- 65th IEEE Conference on Decision and Control (CDC), 2026.
 
 - [https://arxiv.org/pdf/2604.27355 Over-Approximating Minimizer Sets of Constrained Convex Programs with Parametric Uncertainty via Reachability Analysis] \n
 -- Brendan Gould\*, *Chih-Yuan Chiu*\*, Antoine P Leeman, Kyriakos G Vamvoudakis, Samuel Coogan, Glen Chou. \n
